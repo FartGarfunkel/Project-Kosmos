@@ -1,6 +1,8 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 5, 27 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 5b, 28 December 2026, for Windows and Linux.**
+
+**New in it:** raiders fight fair, stations are full of people and have up to three more floors with stories and riddles, great freighters too, 95 rooms made by hand below the ground, and landing pad, dish and garage of your base work. All of it stands in the Hub under **Patch notes**.
 
 INDEV means *in development*, and early. A lot works already, a lot is still missing, and some things will break. If you play it, press **F8** whenever something feels good, wrong or broken: it keeps a picture and your note for us.
 
@@ -10,6 +12,8 @@ INDEV means *in development*, and early. A lot works already, a lot is still mis
 |---|---|
 | **Windows 10 and 11** | **[Download the Kosmos Hub for Windows](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-Setup.exe)** |
 | **Linux (64 bit)** | **[Download the Kosmos Hub for Linux](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-linux.tar.gz)** |
+
+There is a version for **[Android phones](https://github.com/FartGarfunkel/Kosmos-Hub#install-it-on-android)** as well, for news, patch notes and the Community.
 
 Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its own page](https://github.com/FartGarfunkel/Kosmos-Hub)**.
 
