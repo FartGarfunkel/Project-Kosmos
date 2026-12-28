@@ -1,8 +1,8 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 5b, 28 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 5c, 28 December 2026, for Windows and Linux.**
 
-**New in it:** raiders fight fair, stations are full of people and have up to three more floors with stories and riddles, great freighters too, 95 rooms made by hand below the ground, and landing pad, dish and garage of your base work. All of it stands in the Hub under **Patch notes**.
+**New in it:** the first repair of your ship no longer goes wrong, holding G docks at once, your hired crew sit with you after loading a save, and the game now says why when something does not go. From ALPHA 5b, a night before: fair raiders, stations full of people, and new floors with stories and riddles. All of it stands in the Hub under **Patch notes**.
 
 INDEV means *in development*, and early. A lot works already, a lot is still missing, and some things will break. If you play it, press **F8** whenever something feels good, wrong or broken: it keeps a picture and your note for us.
 
@@ -243,7 +243,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 ### Fly
 
 - Gentle, heavy and exact. Boost, brake, roll, and a pulse drive between planets.
-- Autopilot, landing and docking help.
+- Autopilot, landing help, and a docking computer that flies her into the bay.
 - **Scan** for stations, freighters, worlds, wrecks and gates, with name and distance.
 
 ### Fight
@@ -260,11 +260,11 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 ### Hire a crew
 
 - Gunner, engineer, pilot, medic, surveyor.
-- Each one has a chair, really works, and learns.
+- Each one sits in their own chair, really works, and learns.
 - Lockers, a mess table and bunks. What you put down stays there.
 
 <table>
-<tr><td width="33%" valign="top"><img src="media/weld.jpg" width="100%" alt="Welding a hole from outside"><br><sub>Welding a hole from outside</sub></td><td width="33%" valign="top"><img src="media/custom.jpg" width="100%" alt="Changing parts"><br><sub>Changing parts</sub></td><td width="33%" valign="top"><img src="media/shield.jpg" width="100%" alt="Shield struck, shutters shut"><br><sub>Shield struck, shutters shut</sub></td></tr>
+<tr><td width="33%" valign="top"><img src="media/custom.jpg" width="100%" alt="Changing parts"><br><sub>Changing parts</sub></td><td width="33%" valign="top"><img src="media/docking.jpg" width="100%" alt="The docking computer flies her in"><br><sub>The docking computer flies her in</sub></td><td width="33%" valign="top"><img src="media/crew.jpg" width="100%" alt="Hired crew in their chairs"><br><sub>Hired crew in their chairs</sub></td></tr>
 </table>
 
 ## Space
@@ -459,7 +459,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 ## Where it stands
 
-**Project Kosmos is in development, and this is an early version. Everything above is in the game today. This is what is still being worked on.**
+**Project Kosmos is in development, and this is an early version. Everything on the pages before is in the game today. This is what is still being worked on.**
 
 ### Being improved
 
