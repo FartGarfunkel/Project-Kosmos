@@ -23,7 +23,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 ## The game in short
 
-<img src="media/oasis_wide.jpg" width="100%" alt="The game in short">
+<img src="media/gate_field_wide.jpg" width="100%" alt="The game in short">
 
 **Project Kosmos is a survival game in space. You start on a strange planet beside a broken ship. You gather, build and repair until she flies, and then the whole galaxy is open: worlds, stations, wrecks, people and pirates. Every new game begins somewhere else.**
 
@@ -59,7 +59,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 ## Real bodies, real machines
 
-<img src="media/computer_wide.jpg" width="100%" alt="Real bodies, real machines">
+<img src="media/at_the_computer_wide.jpg" width="100%" alt="Real bodies, real machines">
 
 **Nothing here is a trick with numbers. Bodies move because their feet push, and ships fail because a part has failed.**
 
@@ -206,7 +206,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 <img src="media/lab_wide.jpg" width="100%" alt="Below the ground">
 
-**Mines, shelters, laboratories, relays and old digs: a small house above, two to five floors below, joined by a lift and a ladder.**
+**Mines, shelters, laboratories, relays and old digs: a small house above, two to five floors below, joined by a lift and a ladder. 95 rooms are made by hand, some with halls over two storeys.**
 
 ### Ten stories
 
@@ -282,8 +282,8 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 ### Who is out there
 
-- **Stations** in 19 outlines: hangars, exchange, bar, quarters, workshops, gate hall.
-- **Great freighters** in 33 shapes: traders, armed traders, raiders, warships.
+- **Stations** in 19 outlines: hangars, exchange, bar, quarters, gate hall, full of people. **Up to three more floors below:** theatre, archive, post office, water works.
+- **Great freighters** in 33 shapes: traders, armed traders, raiders, warships, with up to three more decks.
 - **Wrecks with a story:** sixteen disasters, told by the logs of the people aboard.
 - **Pirates and hunter machines.** Shoot the engines dead, board her, talk her captain round or fight. Then mend her and fly her, or break her up for parts.
 
@@ -324,12 +324,12 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 - Crouch, pick pockets, or talk your way out.
 
 <table>
-<tr><td width="50%" valign="top"><img src="media/captain.jpg" width="100%" alt="A captain gives up"><br><sub>A captain gives up</sub></td><td width="50%" valign="top"><img src="media/gatehall.jpg" width="100%" alt="The gate hall of a station"><br><sub>The gate hall of a station</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="media/captain.jpg" width="100%" alt="A captain gives up"><br><sub>A captain gives up</sub></td><td width="50%" valign="top"><img src="media/great_hall.jpg" width="100%" alt="The great hall of a station"><br><sub>The great hall of a station</sub></td></tr>
 </table>
 
 ## Skills, tools and weapons
 
-<img src="media/tablet_wide.jpg" width="100%" alt="Skills, tools and weapons">
+<img src="media/fight_wide.jpg" width="100%" alt="Skills, tools and weapons">
 
 **You get better at what you do. Your tools show what they know on their own displays, so the screen stays clear.**
 
@@ -386,7 +386,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 ### Live
 
 - Power from sun, wind and burners, batteries, life support, lamps, lockers, furniture.
-- A gate of your own.
+- **A landing pad** that ships use, a dish that finds places, a garage that mends your rover, and a gate of your own.
 
 <table>
 <tr><td width="50%" valign="top"><img src="media/cabin.jpg" width="100%" alt="A log cabin"><br><sub>A log cabin</sub></td><td width="50%" valign="top"><img src="media/bench.jpg" width="100%" alt="The building tool at work"><br><sub>The building tool at work</sub></td></tr>
@@ -465,8 +465,8 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 <table>
 <tr><td><b>Voices</b></td><td>Not every written line has a voice yet. The others show as captions.</td></tr>
-<tr><td><b>Great freighters</b></td><td>They can be taken and flown. Rooms, speed and comfort are still growing.</td></tr>
-<tr><td><b>Balance</b></td><td>Raiders are being made fairer.</td></tr>
+<tr><td><b>Great freighters</b></td><td>They can be taken and flown. Speed and comfort are still growing.</td></tr>
+<tr><td><b>Balance</b></td><td>Raiders are fairer since ALPHA 5b: their first shots miss, and few aim at a time. Four at once are still hard for one.</td></tr>
 <tr><td><b>Furniture and base parts</b></td><td>Not every seat, bed and machine can be used yet.</td></tr>
 <tr><td><b>Rovers</b></td><td>Mud, snow and steep slopes are being tuned.</td></tr>
 <tr><td><b>Windows</b></td><td>Tested on Linux every day. On Windows by a small group of testers.</td></tr>
