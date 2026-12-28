@@ -4,7 +4,14 @@
 
 INDEV means *in development*, and early. A lot works already, a lot is still missing, and some things will break. If you play it, press **F8** whenever something feels good, wrong or broken: it keeps a picture and your note for us.
 
-**How to get it:** through the **[Kosmos Hub](https://github.com/FartGarfunkel/Kosmos-Hub)**, our own launcher. It installs the game, keeps it up to date, downloads only what has changed, and shows the news and patch notes. The first release is being prepared right now; the download will stand here as soon as it is up.
+**How to get it:** through the **Kosmos Hub**, our own launcher. It installs the game, keeps it up to date, downloads only what has changed, and shows the news and patch notes.
+
+| | |
+|---|---|
+| **Windows 10 and 11** | **[Download the Kosmos Hub for Windows](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-Setup.exe)** |
+| **Linux (64 bit)** | **[Download the Kosmos Hub for Linux](https://github.com/FartGarfunkel/Kosmos-Hub/releases/latest/download/Kosmos-Hub-linux.tar.gz)** |
+
+Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its own page](https://github.com/FartGarfunkel/Kosmos-Hub)**.
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
