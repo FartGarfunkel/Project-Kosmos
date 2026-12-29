@@ -1,8 +1,8 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 5c, 28 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 6, 28 December 2026, for Windows and Linux.**
 
-**New in it:** the first repair of your ship no longer goes wrong, holding G docks at once, your hired crew sit with you after loading a save, and the game now says why when something does not go. From ALPHA 5b, a night before: fair raiders, stations full of people, and new floors with stories and riddles. All of it stands in the Hub under **Patch notes**.
+**New in it:** play as a robot or as one of three new peoples, and meet them everywhere. **One in the Chamber**, a duel of holograms at tables in every station. A whole computer on your arm, with a radio. Clear seas, and about 1,500 new sounds. All of it stands in the Hub under **Patch notes**.
 
 INDEV means *in development*, and early. A lot works already, a lot is still missing, and some things will break. If you play it, press **F8** whenever something feels good, wrong or broken: it keeps a picture and your note for us.
 
@@ -19,7 +19,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
-**What is on this page:** [The game in short](#the-game-in-short) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [What lives there](#what-lives-there) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [People](#people) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Sound and comfort](#sound-and-comfort) · [Where it stands](#where-it-stands) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: things and parts](#full-lists-things-and-parts)
+**What is on this page:** [The game in short](#the-game-in-short) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [What lives there](#what-lives-there) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [People](#people) · [One in the Chamber](#one-in-the-chamber) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Sound and comfort](#sound-and-comfort) · [Where it stands](#where-it-stands) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: things and parts](#full-lists-things-and-parts)
 
 ## The game in short
 
@@ -98,7 +98,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 <img src="media/suits_wide_wide.jpg" width="100%" alt="Who you are">
 
-**Start on the ground beside your broken ship, or adrift in orbit in a dead one with a gate aboard. Before that, you decide who wakes up there.**
+**Start on the ground beside your broken ship, or adrift in orbit in a dead one with a gate aboard. Before that, you decide who wakes up there: a human, a robot, or one of three other peoples.**
 
 ### Ten pasts
 
@@ -108,12 +108,14 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 ### The character creator
 
 - Seven pages: who you are, face, body, hair and skin, clothes, suit.
+- **Robots:** eight builds, then every part by itself. They need no air and no food, but power.
+- **Ithuun, Borrod and Querrin,** each with its own heads, skins, hands and feet.
 - 27 hair styles, beards, scars, tattoos, face paint.
 - Sliders for the whole face and body, and 16 voices to choose from.
 
-<img src="media/creator.jpg" width="100%" alt="Suits are put on piece by piece, in any colour: 30 places on the body, 12 makers, 384 whole suits to start from.">
-
-<sub>Suits are put on piece by piece, in any colour: 30 places on the body, 12 makers, 384 whole suits to start from.</sub>
+<table>
+<tr><td width="50%" valign="top"><img src="media/creator.jpg" width="100%" alt="Suits are put on piece by piece, in any colour: 30 places on the body, 12 makers, 384 whole suits to start from."><br><sub>Suits are put on piece by piece, in any colour: 30 places on the body, 12 makers, 384 whole suits to start from.</sub></td><td width="50%" valign="top"><img src="media/peoples.jpg" width="100%" alt="An Ithuun in the creator. Every people can be shaped down to the hands and feet."><br><sub>An Ithuun in the creator. Every people can be shaped down to the hands and feet.</sub></td></tr>
+</table>
 
 ### A gentle start
 
@@ -147,6 +149,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 - Reefs, kelp woods, slopes and a dark floor where plants shine.
 - Shoals of fish that burst apart when you come near.
+- **Clear water** that you can look through, from above and from below.
 - Sunken ruins, for those with the right suit.
 
 ## What lives there
@@ -222,7 +225,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 ### Doors, locks and secrets
 
 - Keypads with real keys. The number is written down somewhere.
-- **Hack over a real wire** from your tablet to the slot.
+- **Hack over a real wire** from your arm or tablet to the slot.
 - Locked cases, opened with picks you make or find.
 
 ### Terminals
@@ -327,6 +330,45 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td width="50%" valign="top"><img src="media/captain.jpg" width="100%" alt="A captain gives up"><br><sub>A captain gives up</sub></td><td width="50%" valign="top"><img src="media/great_hall.jpg" width="100%" alt="The great hall of a station"><br><sub>The great hall of a station</sub></td></tr>
 </table>
 
+## One in the Chamber
+
+<img src="media/duel_wide.jpg" width="100%" alt="One in the Chamber">
+
+**A game inside the game: a duel of holograms, played at tables in every station and on freighters. Against people, against the house, for a stake or just for fun.**
+
+### The rules
+
+- **100 health each, one round in the gun.** The last one standing wins.
+- In your turn, load a round or roll three dice.
+- Two alike: the shot lands, and a card says where.
+- **Three alike: a wild card.** There are 38 of them.
+
+### Around the table
+
+- People play each other, and others stop to watch.
+- Bet on one of the two, or sit down yourself.
+- Two small gunslingers of light act out every roll.
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/duel_card.jpg" width="100%" alt="A wild card: a saucer drops a cow."><br><sub>A wild card: a saucer drops a cow.</sub></td><td width="50%" valign="top"><img src="media/duel_table.jpg" width="100%" alt="A table beside the medic of a station."><br><sub>A table beside the medic of a station.</sub></td></tr>
+</table>
+
+### The computer on your arm
+
+### Everything on one glass
+
+- Vitals, pack, making, tasks, map, link and settings.
+- Data cartridges, and **hacking by wire** from your arm to the slot.
+
+### And a radio
+
+- Eight stations, each with its own music.
+- What you hear depends on the star, the weather and how deep you are.
+
+<img src="media/wrist.jpg" width="100%" alt="The radio page of the computer on your arm.">
+
+<sub>The radio page of the computer on your arm.</sub>
+
 ## Skills, tools and weapons
 
 <img src="media/fight_wide.jpg" width="100%" alt="Skills, tools and weapons">
@@ -407,7 +449,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <sub>Small submarines out of their parts.</sub>
 
 <table>
-<tr><td width="50%" valign="top"><img src="media/sea3.jpg" width="100%" alt="Between giant sea plants"><br><sub>Between giant sea plants</sub></td><td width="50%" valign="top"><img src="media/sunk1.jpg" width="100%" alt="A wreck on the sea floor"><br><sub>A wreck on the sea floor</sub></td></tr>
+<tr><td width="33%" valign="top"><img src="media/clear_sea.jpg" width="100%" alt="The sea at noon"><br><sub>The sea at noon</sub></td><td width="33%" valign="top"><img src="media/sea3.jpg" width="100%" alt="Between giant sea plants"><br><sub>Between giant sea plants</sub></td><td width="33%" valign="top"><img src="media/sunk1.jpg" width="100%" alt="A wreck on the sea floor"><br><sub>A wreck on the sea floor</sub></td></tr>
 </table>
 
 ### Under water
@@ -430,7 +472,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 - 237 pieces of music in layers that follow place, danger and speed, with long silences between.
 - 24 songs on the radios.
-- Own sounds for steps, tools, doors, engines, weather, animals and rooms.
+- Own sounds for steps, tools, doors, engines, weather, animals and rooms, and for what falls and breaks.
 
 ### Controls and cameras
 
@@ -478,8 +520,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td><b>Playing together</b></td><td>Two to four people in one galaxy.</td></tr>
 <tr><td><b>Walking machines</b></td><td>Five classes from 3.5 to 13 metres tall, with 14 bodies and 14 weapons. They already walk in our tests.</td></tr>
 <tr><td><b>A large submarine</b></td><td>One you can walk about in.</td></tr>
-<tr><td><b>Other peoples</b></td><td>More races, and robots with a life of their own.</td></tr>
-<tr><td><b>Clear water</b></td><td>Bright seas that you can look through, from above and from below.</td></tr>
+<tr><td><b>More to play and to do</b></td><td>Duel tables for your own base and ship, and new kinds of work.</td></tr>
 </table>
 
 <img src="media/mechs.jpg" width="100%" alt="Walking machines, as they stand in our workshop today.">
