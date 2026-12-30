@@ -1,6 +1,6 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 7c, 30 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 7d, 30 December 2026, for Windows and Linux.**
 
 **New in it:** play together, up to four over the net or on one screen (early). Stations with up to 2,700 rooms, traders and cargo jobs. 25 kinds of worlds, storms and radiation, anomalies, vaults, 13 raider gangs, walled towns of eight kinds, 42 long tasks, stealth, 117 kinds of animals. 36 hand weapons, 32 ship guns, 441 parts to build with, walking machines, and new games at the tables. All of it stands in the Hub under **Patch notes**.
 
