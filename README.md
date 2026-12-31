@@ -1,8 +1,10 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 7f, 30 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 8, 31 December 2026, for Windows and Linux.**
 
-**New in it:** play together, up to four over the net or on one screen (early). Stations with up to 2,700 rooms, traders and cargo jobs. 25 kinds of worlds, storms and radiation, anomalies, vaults, 13 raider gangs, walled towns of eight kinds, 42 long tasks, stealth, 117 kinds of animals. 36 hand weapons, 32 ship guns, 441 parts to build with, walking machines, and new games at the tables. All of it stands in the Hub under **Patch notes**.
+**New in it:** the long story: somebody watches you out there, there is a signal, and a way to where it comes from. Ships, robots, mechs and submarines are as solid as they look, landing gear folds away, and the great markets run nearly twice as fast.
+
+**Since ALPHA 7:** play together, up to four over the net or on one screen (early). Stations with up to 2,700 rooms, traders and cargo jobs. 25 kinds of worlds, storms and radiation, anomalies, vaults, 13 raider gangs, walled towns of eight kinds, 42 long tasks, stealth, 117 kinds of animals. 36 hand weapons, 32 ship guns, 441 parts to build with, walking machines, and new games at the tables. All of it stands in the Hub under **Patch notes**.
 
 INDEV means *in development*, and early. A lot works already, a lot is still missing, and some things will break. If you play it, press **F8** whenever something feels good, wrong or broken: it keeps a picture and your note for us.
 
@@ -19,7 +21,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
-**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
+**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
 
 ## The game in short
 
@@ -107,6 +109,38 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td><b>Families of coats for the animals</b></td><td>one brown for many</td><td>27</td></tr>
 <tr><td><b>Games at the hologram tables</b></td><td>1</td><td>5</td></tr>
 <tr><td><b>Players</b></td><td>1</td><td>1 to 4, on one computer or over the net (early)</td></tr>
+</table>
+
+## New in ALPHA 8: you are not alone
+
+**The long story is in the game, and everything that moves is as solid as it looks.**
+
+### The story, without giving it away
+
+- **Somebody is watching.** Far off on a ridge, on the floor of the sea, at the end of a wreck, or outside your own window. They do not attack and they do not speak.
+- **They leave things behind,** and what you find belongs together.
+- **There is a signal,** and a way to where it comes from. What you may choose there depends on how you have played.
+- **Three ways it can end,** and the game goes on after each of them.
+- **Syntec has a past:** letters your ship's computer should not get, and old papers in wrecks and bases.
+
+### Ships and machines
+
+- **Landing gear folds away** under the hull after take-off and comes down before you touch the ground.
+- **A ship is as solid as it looks.** No invisible box round her any more.
+- **Hunters, drones, mechs, machines and submarines** have their true shape, every leg and arm by itself. Shots hit the part you aim at.
+- **Crates, pallet trucks and loaders** too.
+
+### Faster
+
+- **The great market of a station** went from 28 to about 50 pictures a second on our test computer, and looks the same.
+- **Autosaves** are hardly felt any more.
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/window8.jpg" width="100%" alt="Outside your own window"><br><sub>Outside your own window</sub></td><td width="50%" valign="top"><img src="media/sea8.jpg" width="100%" alt="In the sea, if you look twice"><br><sub>In the sea, if you look twice</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/door8.jpg" width="100%" alt="A black door. No radar echo, no ground."><br><sub>A black door. No radar echo, no ground.</sub></td><td width="50%" valign="top"><img src="media/gear8.jpg" width="100%" alt="The landing gear folds under the hull"><br><sub>The landing gear folds under the hull</sub></td></tr>
 </table>
 
 ## New in ALPHA 7, at a glance
