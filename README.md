@@ -1,8 +1,10 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 8, 31 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 8a, 31 December 2026, for Windows and Linux.**
 
-**New in it:** the long story: somebody watches you out there, there is a signal, and a way to where it comes from. Ships, robots, mechs and submarines are as solid as they look, landing gear folds away, and the great markets run nearly twice as fast.
+**New in it:** drive your rover or walk your mech into your ship and take it along, the tablet at the controls, something old under the vaults, a black door you can see through.
+
+**New in ALPHA 8:** the long story: somebody watches you out there, there is a signal, and a way to where it comes from. Ships, robots, mechs and submarines are as solid as they look, landing gear folds away, and the great markets run nearly twice as fast.
 
 **Since ALPHA 7:** play together, up to four over the net or on one screen (early). Stations with up to 2,700 rooms, traders and cargo jobs. 25 kinds of worlds, storms and radiation, anomalies, vaults, 13 raider gangs, walled towns of eight kinds, 42 long tasks, stealth, 117 kinds of animals. 36 hand weapons, 32 ship guns, 441 parts to build with, walking machines, and new games at the tables. All of it stands in the Hub under **Patch notes**.
 
@@ -21,7 +23,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
-**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
+**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
 
 ## The game in short
 
@@ -109,6 +111,40 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td><b>Families of coats for the animals</b></td><td>one brown for many</td><td>27</td></tr>
 <tr><td><b>Games at the hologram tables</b></td><td>1</td><td>5</td></tr>
 <tr><td><b>Players</b></td><td>1</td><td>1 to 4, on one computer or over the net (early)</td></tr>
+</table>
+
+## New in ALPHA 8a: bring your rover
+
+**Your machines travel with you, and there is something under the vaults.**
+
+### Rovers and mechs aboard
+
+- **Drive or walk them into your ship:** up the ramp, get out, shut the ramp, fly.
+- **They stand where you parked them,** their weight counts, and they are in your save.
+- **A vehicle bay and a mech bay** in the ship yard, with a whole wall that is the ramp.
+- **Ramps and station doors wait** for whoever stands in the way.
+
+### At the controls
+
+- **The tablet opens in a holder** in front of the pilot.
+- **The course at the rim of the window,** with how far to turn, and the time of flight.
+
+### The story and the vaults
+
+- **The black door is a tear,** always shifting, and one sees through it.
+- **Under the new vaults** lies what Syntec built, and below it something much older. Five histories.
+- **Switch the current on** in a dead vault, and somebody may notice.
+
+### Stations
+
+- **24 small corners laid out by hand,** in stations and great freighters, each with something to read.
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/truck8a.jpg" width="100%" alt="Up the ramp and away"><br><sub>Up the ramp and away</sub></td><td width="50%" valign="top"><img src="media/mech8a.jpg" width="100%" alt="A mech in the mech bay"><br><sub>A mech in the mech bay</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/tear8a.jpg" width="100%" alt="The black door shows where it leads"><br><sub>The black door shows where it leads</sub></td><td width="50%" valign="top"><img src="media/corner8a.jpg" width="100%" alt="A radio left on for a late ship"><br><sub>A radio left on for a late ship</sub></td></tr>
 </table>
 
 ## New in ALPHA 8: you are not alone
