@@ -1,8 +1,10 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 8c, 1 January 2027, for Windows and Linux.**
+**Newest version: INDEV ALPHA 8d, 1 January 2027, for Windows and Linux.**
 
-**New in it:** vaults, towns and station rooms with stories of their own, worlds from tiny moons to great planets, a fire selector, far less memory, and no more black spots on wet floors.
+**New in it:** stations, freighters and vaults follow floor plans and no longer repeat, with homes for everybody who lives there; take your person and ship into a new universe; bay doors bring you in and set you down.
+
+**New in ALPHA 8c:** vaults, towns and station rooms with stories of their own, worlds from tiny moons to great planets, a fire selector, far less memory, and no more black spots on wet floors.
 
 **New in ALPHA 8b:** known faults mended: the dead lie there after loading, raiders in vaults fight, cargo jobs with several crates work, thirty plain models are made anew.
 
@@ -27,7 +29,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
-**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8c: places with a story](#new-in-alpha-8c-places-with-a-story) · [New in ALPHA 8b: mended](#new-in-alpha-8b-mended) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
+**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8d: places with a plan](#new-in-alpha-8d-places-with-a-plan) · [New in ALPHA 8c: places with a story](#new-in-alpha-8c-places-with-a-story) · [New in ALPHA 8b: mended](#new-in-alpha-8b-mended) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
 
 ## The game in short
 
@@ -115,6 +117,30 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td><b>Families of coats for the animals</b></td><td>one brown for many</td><td>27</td></tr>
 <tr><td><b>Games at the hologram tables</b></td><td>1</td><td>5</td></tr>
 <tr><td><b>Players</b></td><td>1</td><td>1 to 4, on one computer or over the net (early)</td></tr>
+</table>
+
+## New in ALPHA 8d: places with a plan
+
+**Stations, freighters and vaults that do not repeat, and a new universe for the ship you have.**
+
+### Places
+
+- **Stations follow a floor plan:** customs, commons, sick bay, crew, homes, plant and command, each once. 120 to 180 rooms of 50 to 60 kinds.
+- **Freighters** have about 115 rooms, each kind of deck once.
+- **As many homes as people:** 44 to 112 in a station, 18 to about 100 in a freighter, 40 to 128 in a vault.
+- **Vaults** have 19 new room layouts and five new kinds of room.
+
+### You and your ship
+
+- **New universe, same ship:** in the pause menu, in space. Person, gear, skills, money, blueprints and ship come along. The old save stays.
+- **Bay doors bring you in:** fly at an open one and you are set down on that pad, or on the nearest free one. Stick or brake takes the ship back.
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/dock8d.jpg" width="100%" alt="Brought in and set down in a station"><br><sub>Brought in and set down in a station</sub></td><td width="50%" valign="top"><img src="media/freight8d.jpg" width="100%" alt="A freighter, midships"><br><sub>A freighter, midships</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/home8d.jpg" width="100%" alt="A family's room in a station"><br><sub>A family's room in a station</sub></td><td width="50%" valign="top"><img src="media/games8d.jpg" width="100%" alt="The games room of a vault"><br><sub>The games room of a vault</sub></td></tr>
 </table>
 
 ## New in ALPHA 8c: places with a story
