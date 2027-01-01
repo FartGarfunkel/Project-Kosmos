@@ -1,8 +1,10 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 8b, 31 December 2026, for Windows and Linux.**
+**Newest version: INDEV ALPHA 8c, 1 January 2027, for Windows and Linux.**
 
-**New in it:** known faults mended: the dead lie there after loading, raiders in vaults fight, cargo jobs with several crates work, thirty plain models are made anew.
+**New in it:** vaults, towns and station rooms with stories of their own, worlds from tiny moons to great planets, a fire selector, far less memory, and no more black spots on wet floors.
+
+**New in ALPHA 8b:** known faults mended: the dead lie there after loading, raiders in vaults fight, cargo jobs with several crates work, thirty plain models are made anew.
 
 **New in ALPHA 8a:** drive your rover or walk your mech into your ship and take it along, the tablet at the controls, something old under the vaults, a black door you can see through.
 
@@ -25,7 +27,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
-**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8b: mended](#new-in-alpha-8b-mended) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
+**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8c: places with a story](#new-in-alpha-8c-places-with-a-story) · [New in ALPHA 8b: mended](#new-in-alpha-8b-mended) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
 
 ## The game in short
 
@@ -113,6 +115,34 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td><b>Families of coats for the animals</b></td><td>one brown for many</td><td>27</td></tr>
 <tr><td><b>Games at the hologram tables</b></td><td>1</td><td>5</td></tr>
 <tr><td><b>Players</b></td><td>1</td><td>1 to 4, on one computer or over the net (early)</td></tr>
+</table>
+
+## New in ALPHA 8c: places with a story
+
+**Places made by hand, worlds of every size, and a game that needs far less memory.**
+
+### New
+
+- **Three whole vaults with a story,** seven rooms each, from the gate to the lowest floor.
+- **Three towns laid out by hand,** and eight small stories in the corners of other towns. Lanterns glow at night.
+- **Eighteen stories in stations,** each told by four neighbouring rooms.
+- **Worlds from 3 to 125 km in radius,** from tiny moons to great planets.
+- **Fire selector:** key 9, or hold Down on the pad: full auto, bursts of three, single shots.
+
+### Mended
+
+- **Far less memory:** in a station's market the graphics card needs about 3.9 GB instead of 6, and a station you left is given back.
+- **No black ragged spots** on wet steps and floors.
+- **Rain stays outside** the roofs; clouds and smoke look right again.
+- **Two planets** no longer stand inside each other round small red suns.
+- **Doors of sea houses** wait for somebody who stands in them.
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/vault8c.jpg" width="100%" alt="A class room in a vault"><br><sub>A class room in a vault</sub></td><td width="50%" valign="top"><img src="media/town8c.jpg" width="100%" alt="The landing field of Ennis Light at night"><br><sub>The landing field of Ennis Light at night</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/room8c.jpg" width="100%" alt="One of four rooms that tell a story"><br><sub>One of four rooms that tell a story</sub></td><td width="50%" valign="top"><img src="media/moon8c.jpg" width="100%" alt="A moon of 3 km"><br><sub>A moon of 3 km</sub></td></tr>
 </table>
 
 ## New in ALPHA 8b: mended
