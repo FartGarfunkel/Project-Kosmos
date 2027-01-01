@@ -1,8 +1,10 @@
 <p align="center"><img src="media/banner.jpg" width="100%" alt="Project Kosmos: crash on a world nobody chose for you, mend your ship, fly to the next world without a single loading screen"></p>
 
-**Newest version: INDEV ALPHA 8d, 1 January 2027, for Windows and Linux.**
+**Newest version: INDEV ALPHA 8e, 1 January 2027, for Windows and Linux.**
 
-**New in it:** stations, freighters and vaults follow floor plans and no longer repeat, with homes for everybody who lives there; take your person and ship into a new universe; bay doors bring you in and set you down.
+**New in it:** the known faults of ALPHA 8d: your great freighter comes along into a new universe, vaults have a real barber's room, and things on shelves and rails no longer run into each other.
+
+**New in ALPHA 8d:** stations, freighters and vaults follow floor plans and no longer repeat, with homes for everybody who lives there; take your person and ship into a new universe; bay doors bring you in and set you down.
 
 **New in ALPHA 8c:** vaults, towns and station rooms with stories of their own, worlds from tiny moons to great planets, a fire selector, far less memory, and no more black spots on wet floors.
 
@@ -29,7 +31,7 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 
 **Everything below as a document to keep:** [Project-Kosmos.pdf](Project-Kosmos.pdf)
 
-**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8d: places with a plan](#new-in-alpha-8d-places-with-a-plan) · [New in ALPHA 8c: places with a story](#new-in-alpha-8c-places-with-a-story) · [New in ALPHA 8b: mended](#new-in-alpha-8b-mended) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
+**What is on this page:** [The game in short](#the-game-in-short) · [The numbers, before and after](#the-numbers-before-and-after) · [New in ALPHA 8e: mended](#new-in-alpha-8e-mended) · [New in ALPHA 8d: places with a plan](#new-in-alpha-8d-places-with-a-plan) · [New in ALPHA 8c: places with a story](#new-in-alpha-8c-places-with-a-story) · [New in ALPHA 8b: mended](#new-in-alpha-8b-mended) · [New in ALPHA 8a: bring your rover](#new-in-alpha-8a-bring-your-rover) · [New in ALPHA 8: you are not alone](#new-in-alpha-8-you-are-not-alone) · [New in ALPHA 7, at a glance](#new-in-alpha-7-at-a-glance) · [New in ALPHA 7: people and gangs](#new-in-alpha-7-people-and-gangs) · [One world, no seams](#one-world-no-seams) · [Real bodies, real machines](#real-bodies-real-machines) · [Who you are](#who-you-are) · [Worlds](#worlds) · [Twelve more kinds of worlds](#twelve-more-kinds-of-worlds) · [What lives there](#what-lives-there) · [Plants that bite back](#plants-that-bite-back) · [Places to find](#places-to-find) · [Below the ground](#below-the-ground) · [Your ship](#your-ship) · [Space](#space) · [Stations](#stations) · [A look inside the stations](#a-look-inside-the-stations) · [Great freighters](#great-freighters) · [People](#people) · [Games at the tables](#games-at-the-tables) · [Skills, tools and weapons](#skills-tools-and-weapons) · [Twelve new hand weapons](#twelve-new-hand-weapons) · [Walking machines and companions](#walking-machines-and-companions) · [Gather, make, build](#gather-make-build) · [On wheels and under water](#on-wheels-and-under-water) · [Playing together](#playing-together) · [Full lists: materials and skills](#full-lists-materials-and-skills) · [Full lists: weapons and equipment](#full-lists-weapons-and-equipment) · [Full lists: parts to build with](#full-lists-parts-to-build-with)
 
 ## The game in short
 
@@ -117,6 +119,29 @@ Start it, choose Project Kosmos, press **Install**. More about the Hub: **[its o
 <tr><td><b>Families of coats for the animals</b></td><td>one brown for many</td><td>27</td></tr>
 <tr><td><b>Games at the hologram tables</b></td><td>1</td><td>5</td></tr>
 <tr><td><b>Players</b></td><td>1</td><td>1 to 4, on one computer or over the net (early)</td></tr>
+</table>
+
+## New in ALPHA 8e: mended
+
+**The known faults of ALPHA 8d, and your great freighter comes along.**
+
+### New
+
+- **Your great freighter comes along into a new universe,** with hold, guns, furniture and everything lying in her. With two players as well.
+- **A real barber's room in vaults:** chairs, stands with basin and mirror, a striped pole and a broom.
+
+### Mended
+
+- **Things on shelves, desks and racks** no longer run into each other. Coats and suits hang clear of each other.
+- **Markers of stations** no longer stand twice after a jump away and back.
+- **In wide rooms** the things on the walls are spread over all walls again.
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/barber8e.jpg" width="100%" alt="The barber in a vault"><br><sub>The barber in a vault</sub></td><td width="50%" valign="top"><img src="media/great8e.jpg" width="100%" alt="Landed in the great freighter with a controller"><br><sub>Landed in the great freighter with a controller</sub></td></tr>
+</table>
+
+<table>
+<tr><td width="50%" valign="top"><img src="media/shelf8e.jpg" width="100%" alt="The barber, from the back"><br><sub>The barber, from the back</sub></td><td width="50%" valign="top"><img src="media/two8e.jpg" width="100%" alt="The barber's chair"><br><sub>The barber's chair</sub></td></tr>
 </table>
 
 ## New in ALPHA 8d: places with a plan
